@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEIS MCP Server | 차세대 교육 데이터 게이트웨이</title>
+    <meta name="description" content="AI 에이전트에 전국 초중고 교육 데이터를 완벽하게 연동하세요.">
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Liquid Glass Cursor -->
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <nav class="gnb">
+        <div class="container gnb-inner">
+            <a href="#" class="logo magnetic-btn">
+                <div class="gemini-sparkle"></div>
+                <span>NEIS MCP</span>
+            </a>
+            <div class="gnb-right">
+                <div class="gnb-links">
+                    <a href="#why-mcp" class="magnetic-btn">Why MCP?</a>
+                    <a href="#deep-dive" class="magnetic-btn">Deep Dive</a>
+                    <a href="#use-cases" class="magnetic-btn">Use Cases</a>
+                    <a href="#contribute" class="magnetic-btn">GitHub</a>
+                </div>
+                <button class="theme-toggle magnetic-btn" id="theme-toggle" aria-label="Toggle Theme">
+                    <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="gemini-aurora-bg">
+        <div class="aurora aurora-1"></div>
+        <div class="aurora aurora-2"></div>
+        <div class="aurora aurora-3"></div>
+    </div>
+
+    <header class="hero container">
+        <div class="hero-content">
+            <span class="badge magnetic-btn">✨ v1.0 Fully Operational</span>
+            <h1 class="hero-title">
+                AI와 교육 데이터의<br>
+                <span class="fluid-text">가장 유연한 결합.</span>
+            </h1>
+            <p class="hero-subtitle">전국의 학교 검색, 급식, 시간표 데이터를 단 하나의 엔드포인트로 연동하세요.<br>Model Context Protocol(MCP) 기반의 완벽한 AI 게이트웨이입니다.</p>
+            
+            <div class="hero-action">
+                <div class="url-input-wrapper">
+                    <span class="method">SERVER URL</span>
+                    <input type="text" id="mcp-url" value="https://neis-mcp.duckdns.org/mcp" readonly>
+                    <button id="copy-btn" class="btn-primary magnetic-btn">복사하기</button>
+                </div>
+                <p class="help-text">설정 하나로 당신의 AI에 강력한 교육 데이터를 주입하세요.</p>
+            </div>
+        </div>
+    </header>
+
+    <section id="why-mcp" class="section">
+        <div class="container">
+            <h2 class="section-title center">왜 NEIS MCP인가요?</h2>
+            <p class="section-desc center">기존의 복잡한 API 연동 방식에서 벗어나 AI의 언어로 소통합니다.</p>
+            
+            <div class="grid-3">
+                <div class="glass-card magnetic-hover">
+                    <div class="icon-box">🔗</div>
+                    <h3>Zero Integration</h3>
+                    <p>API 키를 발급받고, 헤더를 설정하고, JSON을 파싱하는 코드를 작성할 필요가 없습니다. URL 하나면 AI가 스스로 도구를 인식하고 사용합니다.</p>
+                </div>
+                <div class="glass-card magnetic-hover">
+                    <div class="icon-box">🧠</div>
+                    <h3>AI-Optimized Data</h3>
+                    <p>나이스 공공데이터의 복잡한 코드(알레르기 번호, 지역 코드 등)를 AI가 이해하고 사람에게 말하기 가장 좋은 순수 텍스트 형태로 실시간 정제하여 제공합니다.</p>
+                </div>
+                <div class="glass-card magnetic-hover">
+                    <div class="icon-box">⚡</div>
+                    <h3>Real-time Access</h3>
+                    <p>데이터를 모아두지 않습니다. 사용자가 AI에게 질문하는 바로 그 순간, 국가 교육 포털에 실시간으로 접근하여 가장 최신의 식단과 시간표를 가져옵니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="deep-dive" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">기능 딥 다이브 (Deep Dive)</h2>
+            <p class="section-desc">AI가 사용할 수 있는 3가지 핵심 도구의 파라미터와 반환 구조입니다.</p>
+            
+            <div class="deep-dive-card">
+                <div class="dd-info">
+                    <span class="tool-name">search_school</span>
+                    <h3>정확한 학교 검색 메커니즘</h3>
+                    <p>AI가 자연어("한민고", "단대부고")를 입력하면 내부에서 전국 교육청 데이터베이스를 쿼리합니다.</p>
+                    <div class="params">
+                        <strong>Parameters:</strong>
+                        <ul>
+                            <li><code>schoolName</code> (String): 검색할 학교 이름</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="dd-code">
+                    <pre><code>// AI의 요청
+{
+  "name": "search_school",
+  "arguments": { "schoolName": "단국대학교부속소프트웨어고등학교" }
+}
+
+// 서버의 응답
+[
+  {
+    "SCHUL_NM": "단국대학교부속소프트웨어고등학교",
+    "ATPT_OFCDC_SC_CODE": "B10",
+    "SD_SCHUL_CODE": "7010083",
+    "SCHUL_KND_SC_NM": "고등학교"
+  }
+]</code></pre>
+                </div>
+            </div>
+
+            <div class="deep-dive-card reverse">
+                <div class="dd-info">
+                    <span class="tool-name">get_meal</span>
+                    <h3>일일 급식 및 영양 정보</h3>
+                    <p>특정 날짜의 조식/중식/석식을 분리하여 알레르기 코드가 제거된 순수 텍스트로 변환합니다.</p>
+                    <div class="params">
+                        <strong>Parameters:</strong>
+                        <ul>
+                            <li><code>officeCode</code>: 교육청 코드 (예: B10)</li>
+                            <li><code>schoolCode</code>: 표준 학교 코드</li>
+                            <li><code>date</code>: YYYYMMDD 형식의 날짜 (예: 20260812)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="dd-code">
+                    <pre><code>// 서버의 응답 예시
+[
+  {
+    "MMEAL_SC_NM": "중식",
+    "MLSV_YMD": "20260812",
+    "DDISH_NM": "현미밥\n돈육김치찌개\n치킨까스\n깍두기",
+    "CAL_INFO": "845.2 Kcal"
+  }
+]</code></pre>
+                </div>
+            </div>
+
+            <div class="deep-dive-card">
+                <div class="dd-info">
+                    <span class="tool-name">get_timetable</span>
+                    <h3>학급별 정규 시간표</h3>
+                    <p>초, 중, 고등학교, 특수학교의 학년 및 반을 지정하여 그날의 교시별 수업 과목을 정확히 조회합니다.</p>
+                    <div class="params">
+                        <strong>Parameters:</strong>
+                        <ul>
+                            <li><code>schoolType</code>: "초등학교", "중학교", "고등학교", "특수학교"</li>
+                            <li><code>grade</code> / <code>classNm</code>: 학년 및 반</li>
+                            <li><code>date</code>: YYYYMMDD 형식의 날짜</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="dd-code">
+                    <pre><code>// 서버의 응답 예시
+[시간표 - 20260812]
+1교시: 데이터베이스
+2교시: 네트워크
+3교시: 영어
+4교시: 체육
+5교시: 자료구조</code></pre>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="use-cases" class="section">
+        <div class="container">
+            <h2 class="section-title center">무궁무진한 활용 사례 (Use Cases)</h2>
+            <p class="section-desc center">NEIS MCP를 통해 당신만의 혁신적인 교육/학생용 AI 앱을 구축하세요.</p>
+
+            <div class="grid-3">
+                <div class="usecase-card magnetic-hover">
+                    <div class="usecase-img u-1">⏰</div>
+                    <h4>스마트 알람 & 급식 요정</h4>
+                    <p>Gemini 또는 Claude 기반의 챗봇과 연결하여, 매일 아침 7시마다 "오늘의 시간표와 급식 메뉴, 칼로리"를 카카오톡이나 디스코드로 보내주는 나만의 AI 비서를 만들 수 있습니다.</p>
+                </div>
+                <div class="usecase-card magnetic-hover">
+                    <div class="usecase-img u-2">👨‍👩‍👧‍👦</div>
+                    <h4>학부모용 맞춤형 캘린더</h4>
+                    <p>자녀가 여러 명이라도 문제없습니다. AI에게 "내일 첫째(초3)와 둘째(중1)의 시간표를 비교해서 표로 만들어줘"라고 지시하기만 하면 즉시 완벽한 요약 리포트를 얻을 수 있습니다.</p>
+                </div>
+                <div class="usecase-card magnetic-hover">
+                    <div class="usecase-img u-3">🤖</div>
+                    <h4>학교 커뮤니티 전용 디스코드 봇</h4>
+                    <p>학생회나 동아리에서 사용하는 디스코드 서버에 MCP 연동 봇을 추가하세요. "/급식" 명령어 하나면 AI가 자연스럽고 재치 있는 말투로 오늘의 메뉴를 브리핑해 줍니다.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contribute" class="section contribute-section">
+        <div class="container center">
+            <div class="contribute-glass magnetic-hover">
+                <div class="github-icon">
+                    <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                </div>
+                <h2>오픈소스 생태계에 기여하세요! (Contribute)</h2>
+                <p>NEIS MCP 서버는 누구나 참여할 수 있는 열린 오픈소스 프로젝트입니다.<br>더 나은 교육용 AI 인프라를 만들기 위해 코드를 분석하고 새로운 기능을 제안해 주세요.</p>
+                <a href="https://github.com/danielkj08/Neis-API" target="_blank" class="btn-github magnetic-btn">
+                    GitHub 리포지토리 방문하기
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-info">
+                <div class="logo">
+                    <div class="gemini-sparkle small"></div>
+                    <span>NEIS MCP</span>
+                </div>
+                <p>Korean Education Data Gateway for AI Agents.</p>
+                <p class="copyright">&copy; 2026 NEIS MCP Project & danielkj08.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#why-mcp">특징</a>
+                <a href="#deep-dive">기능 상세</a>
+                <a href="#use-cases">활용 사례</a>
+                <a href="https://github.com/danielkj08/Neis-API">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
