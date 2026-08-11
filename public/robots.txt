@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neis-mcp.duckdns.org/sitemap.xml
